@@ -11,7 +11,7 @@ IT manager and product lead, shipping business systems since 2014: POS and ERP f
 <td width="55%" valign="top"><a href="https://chunandika90.github.io/freight-erp-hris-case-study/"><img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Cargo ERP dashboard by division" width="100%"></a></td>
 <td width="45%" valign="top">
 <h3>Freight forwarding ERP + HRIS</h3>
-A China–Indonesia sea and air cargo company ran on Google Sheets that every team edited by hand. I mapped the business from China warehouse to last mile, then built one ERP for it: marking codes, consolidation, pricing by CBM and weight, invoices, WhatsApp updates and a customer portal. A second system replaced their paid payroll service.<br><br>
+A China–Indonesia sea and air cargo company ran on Google Sheets that every team edited by hand. I joined the ERP a week after it started and became its lead developer (887 of 1,541 commits): with one other developer we mapped the business from China warehouse to last mile and built one ERP for it: marking codes, consolidation, pricing by CBM and weight, invoices, WhatsApp updates and a customer portal. A second system replaced their paid payroll service.<br><br>
 <sub>Business analysis · PHP · MariaDB · WhatsApp and Claude API</sub><br><br>
 <a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a> · <a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a>
 </td>
