@@ -11,6 +11,7 @@ Since mid-2026 I build with Claude Code (Anthropic's AI coding agent). I write t
 | Repo | What it shows | Live demo |
 |---|---|---|
 | [agentic-engineering-playbook](https://github.com/chunandika90/agentic-engineering-playbook) | How one person runs parallel Claude Code sessions and a team of 22 role agents without losing context: work split, rules, numbers, the script that counts them | [open](https://chunandika90.github.io/agentic-engineering-playbook/) |
+| [mcp-server-demo](https://github.com/chunandika90/mcp-server-demo) | A working MCP server: 9 tools, API keys with scopes, daily cost quota, rate limits, audit log, 43 tests, Docker and VPS install script | code |
 | [web-apps-internal-tools](https://github.com/chunandika90/web-apps-internal-tools) | Four web apps as static demos: media production app, team knowledge hub, agent dashboard, agency website + CMS | [open](https://chunandika90.github.io/web-apps-internal-tools/) |
 | [ai-video-production-pipeline](https://github.com/chunandika90/ai-video-production-pipeline) | AI first frame and animation, then server-side ffmpeg edits at $0 per video | [open](https://chunandika90.github.io/ai-video-production-pipeline/) |
 | [design-system-and-graphics](https://github.com/chunandika90/design-system-and-graphics) | A UI redesign with its design system, and a reusable social carousel template | [open](https://chunandika90.github.io/design-system-and-graphics/) |
