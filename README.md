@@ -1,31 +1,115 @@
-# Andika
+<a href="https://chunandika90.github.io/"><img src="assets/banner.png" alt="Andika: IT manager and product lead who builds with AI agents" width="100%"></a>
 
-**Portfolio:** [chunandika90.github.io](https://chunandika90.github.io/) · [LinkedIn](https://www.linkedin.com/in/andika-andika-b3a785116)
+**[Portfolio site](https://chunandika90.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/andika-andika-b3a785116)** · Jakarta, open to relocation
 
-IT manager and product lead in Jakarta, shipping business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads.
+IT manager and product lead, shipping business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads. Since mid-2026 I build with Claude Code: I write the requirements, split the work across agents, review every change and own the release.
 
-Since mid-2026 I build with Claude Code (Anthropic's AI coding agent). I write the requirements, split the work, review every change and own the release. Between 14 Nov and 1 Dec 2026 that meant 167 Claude Code sessions and 779 subagent runs, up to 15 working at the same time, on two production web apps. How that is organised: [agentic-engineering-playbook](https://github.com/chunandika90/agentic-engineering-playbook).
+## Start here
+
+<table>
+<tr>
+<td width="55%" valign="top"><a href="https://chunandika90.github.io/agentic-engineering-playbook/"><img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Timeline of parallel Claude Code sessions" width="100%"></a></td>
+<td width="45%" valign="top">
+<h3>Agentic engineering playbook</h3>
+How one person runs parallel Claude Code sessions and 22 role agents without losing context: a lead session, side sessions with written briefs, four work lanes, one request board, a decision log, and the script that counts it all from real transcripts.<br><br>
+<b>167</b> sessions · <b>15</b> at once at peak · <b>779</b> subagent runs<br>
+<sub>Claude Code · MCP · multi-agent workflow · release management</sub><br><br>
+<a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a> · <a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a>
+</td>
+</tr>
+</table>
 
 ## Portfolio
 
-| Repo | What it shows | Live demo |
-|---|---|---|
-| [agentic-engineering-playbook](https://github.com/chunandika90/agentic-engineering-playbook) | How one person runs parallel Claude Code sessions and a team of 22 role agents without losing context: work split, rules, numbers, the script that counts them | [open](https://chunandika90.github.io/agentic-engineering-playbook/) |
-| [mcp-server-demo](https://github.com/chunandika90/mcp-server-demo) | A working MCP server: 9 tools, API keys with scopes, daily cost quota, rate limits, audit log, 43 tests, Docker and VPS install script | code |
-| [web-apps-internal-tools](https://github.com/chunandika90/web-apps-internal-tools) | Four web apps as static demos: media production app, team knowledge hub, agent dashboard, agency website + CMS | [open](https://chunandika90.github.io/web-apps-internal-tools/) |
-| [ai-video-production-pipeline](https://github.com/chunandika90/ai-video-production-pipeline) | AI first frame and animation, then server-side ffmpeg edits at $0 per video | [open](https://chunandika90.github.io/ai-video-production-pipeline/) |
-| [design-system-and-graphics](https://github.com/chunandika90/design-system-and-graphics) | A UI redesign with its design system, and a reusable social carousel template | [open](https://chunandika90.github.io/design-system-and-graphics/) |
-| [presentation-decks](https://github.com/chunandika90/presentation-decks) | Three decks on building software with AI agents, presentable in the browser | [open](https://chunandika90.github.io/presentation-decks/) |
-| [freight-erp-hris-case-study](https://github.com/chunandika90/freight-erp-hris-case-study) | Freight forwarding ERP and HR/payroll for a China–Indonesia cargo company: business flow, architecture, data model, screenshots | [open](https://chunandika90.github.io/freight-erp-hris-case-study/) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/freight-erp-hris-case-study/"><img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Freight forwarding ERP + HRIS" width="100%"></a>
+<h3>Freight forwarding ERP + HRIS</h3>
+Two systems for a China–Indonesia sea and air cargo company: shared-container flow from China warehouse to last mile, pricing by CBM and weight, HR and payroll for about 30 staff.<br>
+<sub>Business analysis · PHP · MariaDB · WhatsApp and Claude API</sub><br><br>
+<a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a> · <a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/chunandika90/mcp-server-demo"><img src="assets/mcp-server-demo.png" alt="MCP server you can run" width="100%"></a>
+<h3>MCP server you can run</h3>
+Nine tools over a sample shop database, API keys with scopes, a daily cost quota, rate limits and an audit log. Stdio and Streamable HTTP.<br>
+<sub>TypeScript · MCP SDK · SQLite · 43 tests · Docker · Caddy + systemd</sub><br><br>
+<a href="https://github.com/chunandika90/mcp-server-demo">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/web-apps-internal-tools/"><img src="https://chunandika90.github.io/web-apps-internal-tools/media-production-app/screenshots/01-studio-home.png" alt="Web apps and internal tools" width="100%"></a>
+<h3>Web apps and internal tools</h3>
+Four apps rebuilt as static demos: an AI media production app, a team knowledge hub, an agent dashboard, and an agency website with its CMS.<br>
+<sub>JavaScript · product design · internal tools</sub><br><br>
+<a href="https://chunandika90.github.io/web-apps-internal-tools/">Live demos</a> · <a href="https://github.com/chunandika90/web-apps-internal-tools">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/ai-video-production-pipeline/"><img src="https://chunandika90.github.io/ai-video-production-pipeline/02-auto-edit-engine/screenshots/broll.png" alt="AI video production pipeline" width="100%"></a>
+<h3>AI video production pipeline</h3>
+AI first frame and animation, then server-side ffmpeg edits: B-roll, zoom, captions, sound effects, at $0 per video.<br>
+<sub>Generative video · ffmpeg · automation</sub><br><br>
+<a href="https://chunandika90.github.io/ai-video-production-pipeline/">Live demo</a> · <a href="https://github.com/chunandika90/ai-video-production-pipeline">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/design-system-and-graphics/"><img src="https://chunandika90.github.io/design-system-and-graphics/01-ui-redesign-design-system/tokens-sheet.png" alt="Design system and graphics" width="100%"></a>
+<h3>Design system and graphics</h3>
+A UI redesign with its design system and clickable prototype, and the template behind my social media carousels.<br>
+<sub>Design system · UI · HTML and CSS</sub><br><br>
+<a href="https://chunandika90.github.io/design-system-and-graphics/">Live site</a> · <a href="https://github.com/chunandika90/design-system-and-graphics">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/presentation-decks/"><img src="https://chunandika90.github.io/presentation-decks/01-ai-agent-team/slides/slide-01.png" alt="Presentation decks" width="100%"></a>
+<h3>Presentation decks</h3>
+Three decks on building software with a team of AI agents: roles, rules, release flow, trade-offs and cost.<br>
+<sub>Storytelling · stakeholder communication</sub><br><br>
+<a href="https://chunandika90.github.io/presentation-decks/">Open decks</a> · <a href="https://github.com/chunandika90/presentation-decks">Repository</a>
+</td>
+</tr>
+</table>
 
-## Client and product work (public)
+## Client and product work
 
-| Repo | What it is | Stack |
-|---|---|---|
-| [mirjov](https://github.com/chunandika90/mirjov) | Back-office ERP for a furniture maker: quotations to delivery orders, FIFO inventory, manufacturing | PHP 8, MySQL, vanilla JS, FPDF |
-| [studiodinding-id](https://github.com/chunandika90/studiodinding-id) | Portfolio website and custom CMS for an architecture studio | PHP 8, MySQL, React 18 (UMD) |
-| [erp_penawaran_lakuemas](https://github.com/chunandika90/erp_penawaran_lakuemas) | ERP for gold trading: vendor quotations, POs, serialized stock, sales | PHP 8, MySQL, Chart.js |
-| [klontong_admin](https://github.com/chunandika90/klontong_admin) | Product admin for a grocery shop, built as a full-stack technical test | Nuxt 3, NestJS, PostgreSQL, Docker |
+Real code from client projects. Each README has an "At a glance" section: what it is, stack, my role and how it was built.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/chunandika90/mirjov"><img src="https://raw.githubusercontent.com/chunandika90/mirjov/main/docs/screenshots/form-penawaran-harga.png" alt="Furniture maker ERP" width="100%"></a>
+<h3>Furniture maker ERP</h3>
+Quotations to delivery orders, multi-warehouse FIFO inventory and a manufacturing module, deployed by GitHub Actions.<br>
+<sub>PHP 8 · MySQL · FPDF · GitHub Actions</sub><br><br>
+<a href="https://github.com/chunandika90/mirjov">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/chunandika90/studiodinding-id"><img src="https://raw.githubusercontent.com/chunandika90/studiodinding-id/main/docs/screenshots/01-home.jpg" alt="Architecture studio website + CMS" width="100%"></a>
+<h3>Architecture studio website + CMS</h3>
+Portfolio site and a custom CMS for an architecture and interior studio, live at studiodinding.id.<br>
+<sub>PHP 8 · MySQL · React 18</sub><br><br>
+<a href="https://github.com/chunandika90/studiodinding-id">Repository</a> · <a href="https://studiodinding.id">Live site</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/chunandika90/erp_penawaran_lakuemas"><img src="https://raw.githubusercontent.com/chunandika90/erp_penawaran_lakuemas/main/docs/screenshots/dashboard.png" alt="Gold trading back office" width="100%"></a>
+<h3>Gold trading back office</h3>
+Vendor quotations, purchase orders, one record per physical gold item with its cost, and sales.<br>
+<sub>PHP 8 · MySQL · Chart.js</sub><br><br>
+<a href="https://github.com/chunandika90/erp_penawaran_lakuemas">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/chunandika90/klontong_admin"><img src="https://raw.githubusercontent.com/chunandika90/klontong_admin/master/docs/screenshots/02-dashboard.png" alt="Grocery product admin" width="100%"></a>
+<h3>Grocery product admin</h3>
+Full-stack technical test delivered in one evening: auth, product CRUD, archive and restore, Docker, CI.<br>
+<sub>Nuxt 3 · NestJS · PostgreSQL · Docker</sub><br><br>
+<a href="https://github.com/chunandika90/klontong_admin">Repository</a>
+</td>
+</tr>
+</table>
 
 ## Private work (code not public)
 
