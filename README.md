@@ -1,5 +1,7 @@
 # Andika
 
+**Portfolio:** [chunandika90.github.io](https://chunandika90.github.io/) · [LinkedIn](https://www.linkedin.com/in/andika-andika-b3a785116)
+
 IT manager and product lead in Jakarta, shipping business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads.
 
 Since mid-2026 I build with Claude Code (Anthropic's AI coding agent). I write the requirements, split the work, review every change and own the release. Between 14 Nov and 1 Dec 2026 that meant 167 Claude Code sessions and 779 subagent runs, up to 15 working at the same time, on two production web apps. How that is organised: [agentic-engineering-playbook](https://github.com/chunandika90/agentic-engineering-playbook).
@@ -13,6 +15,7 @@ Since mid-2026 I build with Claude Code (Anthropic's AI coding agent). I write t
 | [ai-video-production-pipeline](https://github.com/chunandika90/ai-video-production-pipeline) | AI first frame and animation, then server-side ffmpeg edits at $0 per video | [open](https://chunandika90.github.io/ai-video-production-pipeline/) |
 | [design-system-and-graphics](https://github.com/chunandika90/design-system-and-graphics) | A UI redesign with its design system, and a reusable social carousel template | [open](https://chunandika90.github.io/design-system-and-graphics/) |
 | [presentation-decks](https://github.com/chunandika90/presentation-decks) | Three decks on building software with AI agents, presentable in the browser | [open](https://chunandika90.github.io/presentation-decks/) |
+| [freight-erp-hris-case-study](https://github.com/chunandika90/freight-erp-hris-case-study) | Freight forwarding ERP and HR/payroll for a China–Indonesia cargo company: business flow, architecture, data model, screenshots | [open](https://chunandika90.github.io/freight-erp-hris-case-study/) |
 
 ## Client and product work (public)
 
