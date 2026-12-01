@@ -25,11 +25,11 @@ Since mid-2026 I build with Claude Code (Anthropic's AI coding agent). I write t
 
 ## Private work (code not public)
 
-- ERP, CRM and freight system for a China–Indonesia cargo company. Team of two, 1,541 commits. PHP 8.3, MariaDB, WhatsApp and Claude API integrations.
+- ERP, CRM and freight system for a China–Indonesia cargo company. Team of two, 1,541 commits. PHP 8.3, MariaDB, WhatsApp and Claude API integrations. Case study: [freight-erp-hris-case-study](https://github.com/chunandika90/freight-erp-hris-case-study).
 - Back office for a school and therapy centre for children with special needs: assets, purchasing, approvals, finance, staff data. PHP 8.1, MariaDB.
 - Operations app and billing prototype for a social media agency: 17-step client pipeline, WhatsApp and Telegram reminders, virtual account invoices. Node.js, SQLite, PHP.
 - Content planning app for a social media agency: brand rules, competitor scraping, AI post plans through a 3-agent pipeline, Canva autofill. Node.js, Gemini API, Apify.
-- HR and payroll system for about 30 staff: GPS and selfie attendance, leave, formula-based payroll, PDF payslips. JavaScript, PHP 8, SQLite, 1,900+ automated test assertions.
+- HR and payroll system for about 30 staff: GPS and selfie attendance, leave, formula-based payroll, PDF payslips. JavaScript, PHP 8, SQLite, 1,900+ automated test assertions. Same case study.
 - Internal document signing app with ordered signers, email OTP for outside signers and QR-verified final PDFs. Vue 3, Fastify, TypeScript, PostgreSQL.
 - Paper-trading demo of a digital gold app with XP, tiers and quests, built to pitch the idea to management. Go, Expo / React Native.
 
