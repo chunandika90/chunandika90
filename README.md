@@ -1,4 +1,4 @@
-<a href="https://chunandika90.github.io/"><img src="assets/banner.png" alt="Andika: IT manager and product lead who starts from the business problem" width="100%"></a>
+<a href="https://chunandika90.github.io/"><img src="assets/banner.png" alt="Andika: I start from the business problem. A delivery note lists three problems and their outcomes." width="100%"></a>
 
 **[Portfolio site](https://chunandika90.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/andika-andika-b3a785116)** · Jakarta, open to relocation
 
