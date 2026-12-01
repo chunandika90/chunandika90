@@ -24,21 +24,12 @@ A China–Indonesia sea and air cargo company ran on Google Sheets that every te
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chunandika90.github.io/agentic-engineering-playbook/"><img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Agentic engineering playbook" width="100%"></a>
-<h3>How I run AI agents</h3>
-Parallel Claude Code sessions and 22 role agents without losing context: a lead session, written briefs, four work lanes, one request board, a decision log. 167 sessions in 18 days on a $200/month plan, counted by a script from real transcripts.<br>
-<sub>Claude Code · MCP · multi-agent workflow · release management</sub><br><br>
-<a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a> · <a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/chunandika90/mcp-server-demo"><img src="assets/mcp-server-demo.png" alt="MCP server you can run" width="100%"></a>
 <h3>MCP server you can run</h3>
 Nine tools over a sample shop database, API keys with scopes, a daily cost quota, rate limits and an audit log. Stdio and Streamable HTTP.<br>
 <sub>TypeScript · MCP SDK · SQLite · 43 tests · Docker · Caddy + systemd</sub><br><br>
 <a href="https://github.com/chunandika90/mcp-server-demo">Repository</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://chunandika90.github.io/web-apps-internal-tools/"><img src="https://chunandika90.github.io/web-apps-internal-tools/media-production-app/screenshots/01-studio-home.png" alt="Web apps and internal tools" width="100%"></a>
 <h3>Web apps and internal tools</h3>
@@ -46,6 +37,8 @@ Four apps rebuilt as static demos: an AI media production app, a team knowledge 
 <sub>JavaScript · product design · internal tools</sub><br><br>
 <a href="https://chunandika90.github.io/web-apps-internal-tools/">Live demos</a> · <a href="https://github.com/chunandika90/web-apps-internal-tools">Repository</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://chunandika90.github.io/ai-video-production-pipeline/"><img src="https://chunandika90.github.io/ai-video-production-pipeline/02-auto-edit-engine/screenshots/broll.png" alt="AI video production pipeline" width="100%"></a>
 <h3>AI video production pipeline</h3>
@@ -53,8 +46,6 @@ AI first frame and animation, then server-side ffmpeg edits: B-roll, zoom, capti
 <sub>Generative video · ffmpeg · automation</sub><br><br>
 <a href="https://chunandika90.github.io/ai-video-production-pipeline/">Live demo</a> · <a href="https://github.com/chunandika90/ai-video-production-pipeline">Repository</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://chunandika90.github.io/design-system-and-graphics/"><img src="https://chunandika90.github.io/design-system-and-graphics/01-ui-redesign-design-system/tokens-sheet.png" alt="Design system and graphics" width="100%"></a>
 <h3>Design system and graphics</h3>
@@ -62,12 +53,21 @@ A UI redesign with its design system and clickable prototype, and the template b
 <sub>Design system · UI · HTML and CSS</sub><br><br>
 <a href="https://chunandika90.github.io/design-system-and-graphics/">Live site</a> · <a href="https://github.com/chunandika90/design-system-and-graphics">Repository</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://chunandika90.github.io/presentation-decks/"><img src="https://chunandika90.github.io/presentation-decks/01-ai-agent-team/slides/slide-01.png" alt="Presentation decks" width="100%"></a>
 <h3>Presentation decks</h3>
 Three decks on building software with a team of AI agents: roles, rules, release flow, trade-offs and cost.<br>
 <sub>Storytelling · stakeholder communication</sub><br><br>
 <a href="https://chunandika90.github.io/presentation-decks/">Open decks</a> · <a href="https://github.com/chunandika90/presentation-decks">Repository</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://chunandika90.github.io/agentic-engineering-playbook/"><img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Agentic engineering playbook" width="100%"></a>
+<h3>How I run AI agents</h3>
+Parallel Claude Code sessions and 22 role agents without losing context: a lead session, written briefs, four work lanes, one request board, a decision log. 167 sessions in 18 days on a $200/month plan, counted by a script from real transcripts.<br>
+<sub>Claude Code · MCP · multi-agent workflow · release management</sub><br><br>
+<a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a> · <a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a>
 </td>
 </tr>
 </table>
