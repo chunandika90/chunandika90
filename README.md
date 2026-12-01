@@ -1,20 +1,19 @@
-<a href="https://chunandika90.github.io/"><img src="assets/banner.png" alt="Andika: IT manager and product lead who builds with AI agents" width="100%"></a>
+<a href="https://chunandika90.github.io/"><img src="assets/banner.png" alt="Andika: IT manager and product lead who starts from the business problem" width="100%"></a>
 
 **[Portfolio site](https://chunandika90.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/andika-andika-b3a785116)** · Jakarta, open to relocation
 
-IT manager and product lead, shipping business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads. Since mid-2026 I build with Claude Code: I write the requirements, split the work across agents, review every change and own the release.
+IT manager and product lead, shipping business systems since 2014: POS and ERP for a multi-brand retail group, a 6-module SAP S/4HANA rollout, and IT and product for a digital gold platform with 500K+ downloads. I start from the business problem: sit with the people who do the work, find what is worth fixing, then build it. Since mid-2026 I build with Claude Code: I write the requirements, split the work across agents, review every change and own the release.
 
 ## Start here
 
 <table>
 <tr>
-<td width="55%" valign="top"><a href="https://chunandika90.github.io/agentic-engineering-playbook/"><img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Timeline of parallel Claude Code sessions" width="100%"></a></td>
+<td width="55%" valign="top"><a href="https://chunandika90.github.io/freight-erp-hris-case-study/"><img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Cargo ERP dashboard by division" width="100%"></a></td>
 <td width="45%" valign="top">
-<h3>Agentic engineering playbook</h3>
-How one person runs parallel Claude Code sessions and 22 role agents without losing context: a lead session, side sessions with written briefs, four work lanes, one request board, a decision log, and the script that counts it all from real transcripts.<br><br>
-<b>167</b> sessions · <b>15</b> at once at peak · <b>779</b> subagent runs<br>
-<sub>Claude Code · MCP · multi-agent workflow · release management</sub><br><br>
-<a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a> · <a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a>
+<h3>Freight forwarding ERP + HRIS</h3>
+A China–Indonesia sea and air cargo company ran on Google Sheets that every team edited by hand. I mapped the business from China warehouse to last mile, then built one ERP for it: marking codes, consolidation, pricing by CBM and weight, invoices, WhatsApp updates and a customer portal. A second system replaced their paid payroll service.<br><br>
+<sub>Business analysis · PHP · MariaDB · WhatsApp and Claude API</sub><br><br>
+<a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a> · <a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a>
 </td>
 </tr>
 </table>
@@ -24,11 +23,11 @@ How one person runs parallel Claude Code sessions and 22 role agents without los
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chunandika90.github.io/freight-erp-hris-case-study/"><img src="https://chunandika90.github.io/freight-erp-hris-case-study/erp/screenshots/dash.jpg" alt="Freight forwarding ERP + HRIS" width="100%"></a>
-<h3>Freight forwarding ERP + HRIS</h3>
-Two systems for a China–Indonesia sea and air cargo company: shared-container flow from China warehouse to last mile, pricing by CBM and weight, HR and payroll for about 30 staff.<br>
-<sub>Business analysis · PHP · MariaDB · WhatsApp and Claude API</sub><br><br>
-<a href="https://chunandika90.github.io/freight-erp-hris-case-study/">Overview</a> · <a href="https://github.com/chunandika90/freight-erp-hris-case-study">Case study</a>
+<a href="https://chunandika90.github.io/agentic-engineering-playbook/"><img src="https://chunandika90.github.io/agentic-engineering-playbook/demo/screenshots/03-sessions-21nov.jpg" alt="Agentic engineering playbook" width="100%"></a>
+<h3>How I run AI agents</h3>
+Parallel Claude Code sessions and 22 role agents without losing context: a lead session, written briefs, four work lanes, one request board, a decision log. 167 sessions in 18 days on a $200/month plan, counted by a script from real transcripts.<br>
+<sub>Claude Code · MCP · multi-agent workflow · release management</sub><br><br>
+<a href="https://chunandika90.github.io/agentic-engineering-playbook/">Live demo</a> · <a href="https://github.com/chunandika90/agentic-engineering-playbook">Repository</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/chunandika90/mcp-server-demo"><img src="assets/mcp-server-demo.png" alt="MCP server you can run" width="100%"></a>
@@ -49,7 +48,7 @@ Four apps rebuilt as static demos: an AI media production app, a team knowledge 
 <td width="50%" valign="top">
 <a href="https://chunandika90.github.io/ai-video-production-pipeline/"><img src="https://chunandika90.github.io/ai-video-production-pipeline/02-auto-edit-engine/screenshots/broll.png" alt="AI video production pipeline" width="100%"></a>
 <h3>AI video production pipeline</h3>
-AI first frame and animation, then server-side ffmpeg edits: B-roll, zoom, captions, sound effects, at $0 per video.<br>
+AI first frame and animation, then server-side ffmpeg edits: B-roll, zoom, captions, sound effects, for $0 extra per video; only the AI render is paid.<br>
 <sub>Generative video · ffmpeg · automation</sub><br><br>
 <a href="https://chunandika90.github.io/ai-video-production-pipeline/">Live demo</a> · <a href="https://github.com/chunandika90/ai-video-production-pipeline">Repository</a>
 </td>
